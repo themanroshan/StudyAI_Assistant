@@ -14,11 +14,11 @@ A powerful web platform where users can upload study materials (PDF/DOCX) and in
 - ✅ **Flashcards Generator** - Generate Q&A pairs for revision
 
 ### UI Features  
-- Clean, modern ChatGPT-style interface
-- Responsive design for all devices
-- Dark-mode ready
-- Real-time chat with loading indicators
-- Intuitive sidebar navigation
+- Clean, modern ChatGPT-style interface.
+- Responsive design for all devices.
+- Dark-mode ready.
+- Real-time chat with loading indicators.
+- Intuitive sidebar navigation.
 
 ## Tech Stack
 
