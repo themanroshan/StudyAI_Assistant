@@ -13,7 +13,7 @@ A powerful web platform where users can upload study materials (PDF/DOCX) and in
 - ✅ **Quiz Generator** - Create multiple-choice questions from notes
 - ✅ **Flashcards Generator** - Generate Q&A pairs for revision
 
-### UI Features
+### UI Features  
 - Clean, modern ChatGPT-style interface
 - Responsive design for all devices
 - Dark-mode ready
